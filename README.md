@@ -43,9 +43,13 @@ Turning ideas into scalable products — one clean commit at a time.
 
 **DevOps**
 
+**DevOps**
+
 <p align="center">
 <img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED" />
 <img src="https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonwebservices&logoColor=FF9900" />
+<img src="https://img.shields.io/badge/Azure-111827?style=flat-square&logo=microsoftazure&logoColor=0078D4" />
+<img src="https://img.shields.io/badge/Terraform-111827?style=flat-square&logo=terraform&logoColor=7B42BC" />
 <img src="https://img.shields.io/badge/Jenkins-111827?style=flat-square&logo=jenkins&logoColor=D24939" />
 <img src="https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=2088FF" />
 <img src="https://img.shields.io/badge/Nginx-111827?style=flat-square&logo=nginx&logoColor=009639" />
