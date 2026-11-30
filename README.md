@@ -43,8 +43,6 @@ Turning ideas into scalable products — one clean commit at a time.
 
 **DevOps**
 
-**DevOps**
-
 <p align="center">
 <img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED" />
 <img src="https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonwebservices&logoColor=FF9900" />
